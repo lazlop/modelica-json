@@ -55,7 +55,7 @@
       "@type": "ex:Buildings.Controls.OBC.ASHRAE.G36.AHUs.SingleZone.VAV.SetPoints.CoolingCoil",
       "S231:accessSpecifier": "public",
       "S231:description": "Cooling coil control",
-      "S231:graphics": "Placement(transformation(extent={{-10,-10},{10,10}})))",
+      "S231:graphics": "Placement(transformation(extent={{-10,-10},{10,10}}))",
       "S231:hasInstance": [
         {
           "@id": "ex:FromModelica.TestEvaluation_4.cooCoi.controllerTypeCooCoi"
@@ -145,7 +145,7 @@
       "@type": "S231:RealInput",
       "S231:accessSpecifier": "public",
       "S231:description": "Supply air temperature measurement",
-      "S231:graphics": "Placement(transformation(extent={{-140,0},{-100,40}})),iconTransformation(extent={{-140,20},{-100,60}})))",
+      "S231:graphics": "Placement(transformation(extent={{-140,0},{-100,40}}),iconTransformation(extent={{-140,20},{-100,60}}))",
       "S231:label": "TAirSup"
     },
     {
@@ -164,7 +164,7 @@
       "@type": "S231:RealInput",
       "S231:accessSpecifier": "public",
       "S231:description": "Cooling supply air temperature setpoint",
-      "S231:graphics": "Placement(transformation(extent={{-140,40},{-100,80}})),iconTransformation(extent={{-140,60},{-100,100}})))",
+      "S231:graphics": "Placement(transformation(extent={{-140,40},{-100,80}}),iconTransformation(extent={{-140,60},{-100,100}}))",
       "S231:label": "TSupCooSet"
     },
     {
@@ -172,7 +172,7 @@
       "@type": "S231:BooleanInput",
       "S231:accessSpecifier": "public",
       "S231:description": "Supply fan proven on",
-      "S231:graphics": "Placement(transformation(extent={{-140,-80},{-100,-40}})),iconTransformation(extent={{-140,-98},{-100,-58}})))",
+      "S231:graphics": "Placement(transformation(extent={{-140,-80},{-100,-40}}),iconTransformation(extent={{-140,-98},{-100,-58}}))",
       "S231:label": "u1SupFan"
     },
     {
@@ -180,7 +180,7 @@
       "@type": "S231:IntegerInput",
       "S231:accessSpecifier": "public",
       "S231:description": "Zone state",
-      "S231:graphics": "Placement(transformation(extent={{-140,-40},{-100,0}})),iconTransformation(extent={{-140,-60},{-100,-20}})))",
+      "S231:graphics": "Placement(transformation(extent={{-140,-40},{-100,0}}),iconTransformation(extent={{-140,-60},{-100,-20}}))",
       "S231:label": "uZonSta"
     },
     {
@@ -188,7 +188,7 @@
       "@type": "S231:RealOutput",
       "S231:accessSpecifier": "public",
       "S231:description": "Cooling coil position",
-      "S231:graphics": "Placement(transformation(extent={{100,-20},{140,20}})),iconTransformation(extent={{100,-20},{140,20}})))",
+      "S231:graphics": "Placement(transformation(extent={{100,-20},{140,20}}),iconTransformation(extent={{100,-20},{140,20}}))",
       "S231:label": "yCooCoi"
     }
   ]
